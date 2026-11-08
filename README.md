@@ -56,6 +56,10 @@ Every package brings its own Java runtime — no Java installation needed.
 
 The application window is in Spanish.
 
+> **macOS**: the first time it runs, the system asks for the *local network* permission —
+> Pingmaster pings your router to tell whether an outage is your LAN, your ISP or the host.
+> Without it that diagnosis just reports less.
+
 ## Source
 
 The packages are built from the private `Pingmaster-src` repository with the same pipeline that ships

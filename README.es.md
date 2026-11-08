@@ -56,6 +56,10 @@ Cada paquete trae su propio runtime de Java: no hace falta tener Java instalado.
 
 La interfaz está en español.
 
+> **macOS**: la primera vez el sistema pide el permiso de *red local* — Pingmaster hace ping a
+> tu router para distinguir si una caída es de tu red, del proveedor o del host. Sin él ese
+> diagnóstico simplemente informa de menos.
+
 ## Código fuente
 
 Los paquetes se construyen desde el repositorio privado `Pingmaster-src` con la misma cadena que
