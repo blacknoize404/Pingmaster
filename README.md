@@ -66,16 +66,6 @@ The application is in English and Spanish: it follows the system language, or th
 > Pingmaster pings your router to tell whether an outage is your LAN, your ISP or the host.
 > Without it that diagnosis just reports less.
 
-## Source
-
-The packages are built from the private `Pingmaster-src` repository with the same pipeline that ships
-[MathUtils Studio](https://github.com/blacknoize404/MathUtils-Studio): Maven → ProGuard → jlink →
-jpackage → Inno Setup / deb / rpm / dmg. The libraries it uses are public:
-
-- [NetworkUtils](https://github.com/blacknoize404/NetworkUtils) — host latency and network traffic monitoring (Apache-2.0)
-- [PersistenceUtils](https://github.com/blacknoize404/PersistenceUtils) — file-based settings (Apache-2.0)
-- [BI.Windows.Shell](https://github.com/blacknoize404/BI.Windows.Shell) — Windows dark mode and click-through windows (Apache-2.0)
-
 ## Licenses
 
 Pingmaster itself is proprietary, free to use — see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for

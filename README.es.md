@@ -67,16 +67,6 @@ La aplicación está en español y en inglés: sigue el idioma del sistema, o el
 > tu router para distinguir si una caída es de tu red, del proveedor o del host. Sin él ese
 > diagnóstico simplemente informa de menos.
 
-## Código fuente
-
-Los paquetes se construyen desde el repositorio privado `Pingmaster-src` con la misma cadena que
-[MathUtils Studio](https://github.com/blacknoize404/MathUtils-Studio): Maven → ProGuard → jlink →
-jpackage → Inno Setup / deb / rpm / dmg. Las librerías que usa son públicas:
-
-- [NetworkUtils](https://github.com/blacknoize404/NetworkUtils) — latencia de host y monitorización de tráfico de red (Apache-2.0)
-- [PersistenceUtils](https://github.com/blacknoize404/PersistenceUtils) — ajustes en fichero (Apache-2.0)
-- [BI.Windows.Shell](https://github.com/blacknoize404/BI.Windows.Shell) — modo oscuro y ventanas con clic a través en Windows (Apache-2.0)
-
 ## Licencias
 
 Pingmaster en sí es propietario y de uso gratuito: mira [LICENSE](LICENSE) y [NOTICE.md](NOTICE.md)
