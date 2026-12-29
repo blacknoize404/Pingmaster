@@ -9,20 +9,26 @@
 > **Documentación en español**: [README.es.md](README.es.md)
 
 <p align="center">
-  <img src="docs/images/pingmaster-landing.png" alt="Pingmaster landing view, with the start monitoring and settings buttons" width="24%">
-  <img src="docs/images/pingmaster-timeout.png" alt="Pingmaster statistics view, with the response time and network charts" width="26%">
-  <img src="docs/images/pingmaster-settings.png" alt="Pingmaster settings view: host, request type, network interface and timings" width="32%">
-  <img src="docs/images/pingmaster-about.png" alt="Pingmaster about view: version, links and barnesinside branding" width="17%">
+  <img src="docs/images/pingmaster-servers.webp" alt="Pingmaster's server panel: six servers in two groups, one of them down because its certificate has expired" width="90%">
 </p>
 <p align="center">
-  <img src="docs/images/pingmaster-widget.png" alt="Pingmaster widget mode: the floating latency chart without window chrome" width="30%">
-  <img src="docs/images/pingmaster-minimal.png" alt="Pingmaster minimal mode: a compact readout strip with latency and network speeds" width="32%">
+  <img src="docs/images/pingmaster-report.webp" alt="Pingmaster's report: 24 hours of latency with availability and outages" width="45%">
+  <img src="docs/images/pingmaster-options.webp" alt="Pingmaster's options, by category and with a search box" width="45%">
+</p>
+<p align="center">
+  <img src="docs/images/pingmaster-chart.webp" alt="The chart window with the latency of three hosts and the network speed" width="33%">
+  <img src="docs/images/pingmaster-widget.webp" alt="Widget mode: the floating chart without window chrome" width="33%">
+  <img src="docs/images/pingmaster-minimal.webp" alt="Minimal view: a strip with latency, network speeds and system readings" width="24%">
 </p>
 
 ## What it does
 
 - **Continuous monitoring.** Choose a host or API endpoint and Pingmaster probes it on a configurable
-  schedule — HTTP, HTTPS, ICMP or native ICMP.
+  schedule — HTTP, HTTPS, ICMP, a TCP port, a DNS name, or a page that must answer with a given code and text.
+- **Many servers at once.** Advanced mode turns the main window into a panel of up to a hundred servers, each
+  with its own checks — ping, port, web, certificate and DNS — watched from the outside, with nothing to install
+  on them. Outages that arrive together come in a single alert, and any server can have its own desktop widget.
+- **Long-term report.** Latency, availability, outages with their likely cause and data usage, exported to PDF or CSV.
 - **Latency statistics.** A rolling chart of response times per host, plus the current method and
   response state at a glance.
 - **Network speed.** Download and upload speed over the latency chart, measured on the adapter you
@@ -54,7 +60,7 @@ from the [releases](https://github.com/blacknoize404/Pingmaster/releases):
 
 Every package brings its own Java runtime — no Java installation needed.
 
-The application window is in Spanish.
+The application is in English and Spanish: it follows the system language, or the one chosen in Options.
 
 > **macOS**: the first time it runs, the system asks for the *local network* permission —
 > Pingmaster pings your router to tell whether an outage is your LAN, your ISP or the host.

@@ -7,20 +7,27 @@
 > **Web**: [barnesinside.is-a.dev/pingmaster](https://barnesinside.is-a.dev/pingmaster/)
 
 <p align="center">
-  <img src="docs/images/pingmaster-landing.png" alt="Vista principal de Pingmaster, con los botones de iniciar monitorización y ajustes" width="24%">
-  <img src="docs/images/pingmaster-timeout.png" alt="Vista de estadísticas de Pingmaster, con las gráficas de tiempos de respuesta y de red" width="26%">
-  <img src="docs/images/pingmaster-settings.png" alt="Vista de ajustes de Pingmaster: host, tipo de petición, interfaz de red y tiempos" width="32%">
-  <img src="docs/images/pingmaster-about.png" alt="Vista Acerca de de Pingmaster: versión, enlaces y marca barnesinside" width="17%">
+  <img src="docs/images/pingmaster-servers-es.webp" alt="Panel de servidores de Pingmaster: seis servidores en dos grupos, uno caído porque su certificado ha caducado" width="90%">
 </p>
 <p align="center">
-  <img src="docs/images/pingmaster-widget.png" alt="Modo widget de Pingmaster: la gráfica de latencia flotante sin marco" width="30%">
-  <img src="docs/images/pingmaster-minimal.png" alt="Modo mínimo de Pingmaster: una tira compacta con la latencia y las velocidades de red" width="32%">
+  <img src="docs/images/pingmaster-report-es.webp" alt="Informe de Pingmaster: 24 horas de latencia, con la disponibilidad y las caídas" width="45%">
+  <img src="docs/images/pingmaster-options-es.webp" alt="Opciones de Pingmaster, por categorías y con buscador" width="45%">
+</p>
+<p align="center">
+  <img src="docs/images/pingmaster-chart-es.webp" alt="Ventana del gráfico, con la latencia de tres hosts y la velocidad de la red" width="33%">
+  <img src="docs/images/pingmaster-widget.webp" alt="Modo widget: la gráfica flotante sin marco" width="33%">
+  <img src="docs/images/pingmaster-minimal.webp" alt="Vista mínima: una tira con la latencia, las velocidades de red y lecturas del equipo" width="24%">
 </p>
 
 ## Qué hace
 
 - **Monitorización continua.** Elige un host o un endpoint de API y Pingmaster lo sondea según un
-  intervalo configurable: HTTP, HTTPS, ICMP o ICMP nativo.
+  intervalo configurable: HTTP, HTTPS, ICMP, un puerto TCP, un nombre DNS o una página que debe responder con un
+  código y un texto concretos.
+- **Muchos servidores a la vez.** El modo avanzado convierte la ventana principal en un panel de hasta cien
+  servidores, cada uno con sus comprobaciones —ping, puerto, web, certificado y DNS—, vistos desde fuera y sin
+  instalar nada en ellos. Las caídas que llegan juntas salen en un solo aviso, y cada servidor puede tener su widget.
+- **Informe a largo plazo.** Latencia, disponibilidad, caídas con su causa probable y datos usados, exportable a PDF o CSV.
 - **Estadísticas de latencia.** Una gráfica deslizante con los tiempos de respuesta por host, además del
   método y el estado de respuesta actuales de un vistazo.
 - **Velocidad de red.** Descarga y subida sobre la gráfica de latencia, medidas en el adaptador que
@@ -54,7 +61,7 @@ los [releases](https://github.com/blacknoize404/Pingmaster/releases):
 
 Cada paquete trae su propio runtime de Java: no hace falta tener Java instalado.
 
-La interfaz está en español.
+La aplicación está en español y en inglés: sigue el idioma del sistema, o el que se elija en Opciones.
 
 > **macOS**: la primera vez el sistema pide el permiso de *red local* — Pingmaster hace ping a
 > tu router para distinguir si una caída es de tu red, del proveedor o del host. Sin él ese
